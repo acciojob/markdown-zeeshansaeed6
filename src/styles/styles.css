@@ -1,0 +1,12 @@
+.app {
+  display: flex;
+  height: 100vh;
+}
+
+.textarea,
+.preview {
+  width: 50%;
+  padding: 10px;
+  box-sizing: border-box;
+  overflow: auto;
+}
